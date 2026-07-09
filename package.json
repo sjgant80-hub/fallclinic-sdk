@@ -1,0 +1,38 @@
+{
+  "name": "@ai-native-solutions/fallclinic-sdk",
+  "version": "1.0.0",
+  "description": "Sovereign UK private healthcare clinic patient + episode management SDK. CQC KLOEs, DSPT, controlled drugs register, Caldicott, MCA 2005, drug-interaction checks, prescription tracking. Informational tool, not medical advice.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node src/index.js"
+  },
+  "keywords": [
+    "healthcare",
+    "clinic",
+    "cqc",
+    "dspt",
+    "controlled-drugs",
+    "caldicott",
+    "mca-2005",
+    "drug-interactions",
+    "prescription",
+    "uk",
+    "sovereign",
+    "private-healthcare"
+  ],
+  "author": "AI-Native Solutions <hello@ai-nativesolutions.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sjgant80-hub/fallclinic-sdk.git"
+  },
+  "homepage": "https://sjgant80-hub.github.io/fallclinic-sdk/",
+  "engines": {
+    "node": ">=18"
+  }
+}
